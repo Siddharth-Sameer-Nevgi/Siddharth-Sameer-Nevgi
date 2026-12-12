@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 346" width="1120" height="346">
+<title>Siddharth • About</title>
+<defs><clipPath id="bounds"><rect width="1120" height="346" rx="22"/></clipPath></defs><g clip-path="url(#bounds)">
+<rect x="0" y="0" width="1120" height="346" rx="0" fill="#0c1526" stroke="none" stroke-width="1"/>
+<defs><radialGradient id="ink"><stop stop-color="#10304d"/><stop offset="1" stop-color="#10304d" stop-opacity="0"/></radialGradient></defs>
+<circle cx="0" cy="0" r="425" fill="url(#ink)" stroke="none" stroke-width="1"/>
+<g transform="translate(39 44)">
+<text x="0" y="18" fill="#60f3dc" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" letter-spacing="1.5">REAL-TIME APPLICATIONS</text>
+<text x="-2" y="71" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="45" font-weight="700" text-anchor="start" letter-spacing="-1.5">Hi, I’m Siddharth.</text>
+<text x="0" y="115" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="start" letter-spacing="0">I build apps that keep people in sync,</text>
+<text x="0" y="146" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="start" letter-spacing="0">from patients following a hospital queue</text>
+<text x="0" y="177" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="start" letter-spacing="0">to friends chatting in private rooms.</text>
+<text x="0" y="228" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="start" letter-spacing="0">I also compete on CodeChef and LeetCode</text>
+<text x="0" y="259" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="start" letter-spacing="0">and mentor students at VIT Chennai.</text>
+</g>
+<g transform="translate(557 23)">
+<rect x="0" y="0" width="539" height="300" rx="15" fill="#091222" stroke="#263c5d" stroke-width="1.4"/>
+<rect x="21" y="17" width="24" height="24" rx="4" fill="#398cf1" stroke="none" stroke-width="1"/>
+<text x="25" y="36" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" letter-spacing="0">TS</text>
+<text x="58" y="36" fill="#c5d2e7" font-family="Consolas, Liberation Mono, monospace" font-size="19" font-weight="600" text-anchor="start" letter-spacing="0">profile.ts</text>
+<path d="M21 54H165" fill="none" stroke="#75bbff" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M166 54H519" fill="none" stroke="#223653" stroke-width="1.4" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60 72V277" fill="none" stroke="#24334b" stroke-width="1" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40" y="87" fill="#7892b8" font-family="Consolas, Liberation Mono, monospace" font-size="16" font-weight="400" text-anchor="end" letter-spacing="0">1</text>
+<text x="76" y="87" xml:space="preserve" font-family="Courier New, Liberation Mono, monospace" font-size="18.5">
+<tspan fill="#b79aff">const</tspan><tspan fill="#c5d2e7"> </tspan><tspan fill="#87c7ff">siddharth</tspan><tspan fill="#c5d2e7"> </tspan><tspan fill="#c5d2e7">=</tspan><tspan fill="#c5d2e7"> </tspan><tspan fill="#c5d2e7">{</tspan></text>
+<text x="40" y="111" fill="#7892b8" font-family="Consolas, Liberation Mono, monospace" font-size="16" font-weight="400" text-anchor="end" letter-spacing="0">2</text>
+<text x="76" y="111" xml:space="preserve" font-family="Courier New, Liberation Mono, monospace" font-size="18.5">
+<tspan fill="#c5d2e7">  </tspan><tspan fill="#87c7ff">degree</tspan><tspan fill="#c5d2e7">:</tspan><tspan fill="#c5d2e7"> </tspan><tspan fill="#60f3dc">&quot;B.Tech in Computer Science&quot;</tspan><tspan fill="#c5d2e7">,</tspan></text>
+<text x="40" y="135" fill="#7892b8" font-family="Consolas, Liberation Mono, monospace" font-size="16" font-weight="400" text-anchor="end" letter-spacing="0">3</text>
+<text x="76" y="135" xml:space="preserve" font-family="Courier New, Liberation Mono, monospace" font-size="18.5">
+<tspan fill="#c5d2e7">  </tspan><tspan fill="#87c7ff">campus</tspan><tspan fill="#c5d2e7">:</tspan><tspan fill="#c5d2e7"> </tspan><tspan fill="#60f3dc">&quot;VIT Chennai&quot;</tspan><tspan fill="#c5d2e7">,</tspan></text>
+<text x="40" y="159" fill="#7892b8" font-family="Consolas, Liberation Mono, monospace" font-size="16" font-weight="400" text-anchor="end" letter-spacing="0">4</text>
+<text x="76" y="159" xml:space="preserve" font-family="Courier New, Liberation Mono, monospace" font-size="18.5">
+<tspan fill="#c5d2e7">  </tspan><tspan fill="#87c7ff">classOf</tspan><tspan fill="#c5d2e7">:</tspan><tspan fill="#c5d2e7"> </tspan><tspan fill="#ffbe87">2028</tspan><tspan fill="#c5d2e7">,</tspan></text>
+<text x="40" y="183" fill="#7892b8" font-family="Consolas, Liberation Mono, monospace" font-size="16" font-weight="400" text-anchor="end" letter-spacing="0">5</text>
+<text x="76" y="183" xml:space="preserve" font-family="Courier New, Liberation Mono, monospace" font-size="18.5">
+<tspan fill="#c5d2e7">  </tspan><tspan fill="#87c7ff">interests</tspan><tspan fill="#c5d2e7">:</tspan><tspan fill="#c5d2e7"> </tspan><tspan fill="#c5d2e7">[</tspan></text>
+<text x="40" y="207" fill="#7892b8" font-family="Consolas, Liberation Mono, monospace" font-size="16" font-weight="400" text-anchor="end" letter-spacing="0">6</text>
+<text x="76" y="207" xml:space="preserve" font-family="Courier New, Liberation Mono, monospace" font-size="18.5">
+<tspan fill="#c5d2e7">    </tspan><tspan fill="#60f3dc">&quot;Concurrency&quot;</tspan><tspan fill="#c5d2e7">,</tspan><tspan fill="#c5d2e7"> </tspan><tspan fill="#60f3dc">&quot;Algorithms&quot;</tspan><tspan fill="#c5d2e7">,</tspan></text>
+<text x="40" y="231" fill="#7892b8" font-family="Consolas, Liberation Mono, monospace" font-size="16" font-weight="400" text-anchor="end" letter-spacing="0">7</text>
+<text x="76" y="231" xml:space="preserve" font-family="Courier New, Liberation Mono, monospace" font-size="18.5">
+<tspan fill="#c5d2e7">    </tspan><tspan fill="#60f3dc">&quot;Information retrieval&quot;</tspan></text>
+<text x="40" y="255" fill="#7892b8" font-family="Consolas, Liberation Mono, monospace" font-size="16" font-weight="400" text-anchor="end" letter-spacing="0">8</text>
+<text x="76" y="255" xml:space="preserve" font-family="Courier New, Liberation Mono, monospace" font-size="18.5">
+<tspan fill="#c5d2e7">  </tspan><tspan fill="#c5d2e7">]</tspan><tspan fill="#c5d2e7">,</tspan></text>
+<text x="40" y="279" fill="#7892b8" font-family="Consolas, Liberation Mono, monospace" font-size="16" font-weight="400" text-anchor="end" letter-spacing="0">9</text>
+<text x="76" y="279" xml:space="preserve" font-family="Courier New, Liberation Mono, monospace" font-size="18.5">
+<tspan fill="#c5d2e7">}</tspan></text>
+</g>
+</g>
+<rect x="0.8" y="0.8" width="1118.4" height="344.4" rx="21" fill="none" stroke="#24334b" stroke-width="1.6"/>
+</svg>

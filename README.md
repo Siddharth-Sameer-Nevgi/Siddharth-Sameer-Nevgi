@@ -12,25 +12,26 @@
 </p>
 
 <p align="center">
-  <a href="#about">About</a> &nbsp; / &nbsp; <a href="#projects">Projects</a> &nbsp; / &nbsp; <a href="#stack">Stack</a> &nbsp; / &nbsp; <a href="#log">Log</a> &nbsp; / &nbsp; <a href="#stats">Stats</a>
+  <a href="#about"><img width="19%" src="./assets/nav-about.svg" alt="About"></a>
+  <a href="#projects"><img width="19%" src="./assets/nav-projects.svg" alt="Projects"></a>
+  <a href="#stack"><img width="19%" src="./assets/nav-stack.svg" alt="Stack"></a>
+  <a href="#log"><img width="19%" src="./assets/nav-log.svg" alt="Log"></a>
+  <a href="#stats"><img width="19%" src="./assets/nav-stats.svg" alt="Stats"></a>
 </p>
 
 ## About
 
-I’m Siddharth. I build real-time web apps and compete on CodeChef and LeetCode. Two questions I’ve explored in my projects are [how to handle simultaneous bookings](https://github.com/Siddharth-Sameer-Nevgi/mediflow#concurrency) and [when a search system should stop looking for more evidence](https://github.com/Siddharth-Sameer-Nevgi/CAES-RAG/blob/main/docs/DECISIONS.md).
+<p>
+  <picture>
+    <source media="(max-width: 700px)" srcset="./assets/intro-mobile.svg">
+    <img width="100%" src="./assets/intro.svg" alt="I’m Siddharth, a B.Tech computer science student at VIT Chennai, class of 2028. I build real-time apps, compete on CodeChef and LeetCode, and mentor students. My interests include concurrency, algorithms and information retrieval.">
+  </picture>
+</p>
 
-```ts
-const siddharth = {
-  degree: "B.Tech in Computer Science",
-  university: "VIT Chennai",
-  classOf: 2028,
-  interests: [
-    "Concurrency",
-    "Algorithms",
-    "Information retrieval",
-  ],
-}
-```
+<p align="center">
+  <a href="https://github.com/Siddharth-Sameer-Nevgi/mediflow#concurrency"><picture><source media="(max-width: 700px)" srcset="./assets/booking-mobile.svg"><img width="49%" src="./assets/booking.svg" alt="MediFlow — How do you assign queue numbers when ten patients book at once?"></picture></a>
+  <a href="https://github.com/Siddharth-Sameer-Nevgi/CAES-RAG/blob/main/docs/DECISIONS.md"><picture><source media="(max-width: 700px)" srcset="./assets/retrieval-mobile.svg"><img width="49%" src="./assets/retrieval.svg" alt="CAES-RAG — When should a search system stop looking for more evidence?"></picture></a>
+</p>
 
 ## Projects
 
@@ -78,7 +79,7 @@ I joined the competitive programming team at **Microsoft Innovations Club, VIT C
 <p>
   <picture>
     <source media="(max-width: 700px)" srcset="./assets/milestones-mobile.svg">
-    <img src="./assets/milestones.svg" width="100%" alt="LeetCode 1600+, CodeChef 1400+, CGPA 9.27/10. 2nd place in Code-O-Fiesta — CodeChef VIT Chennai, 2026. 2nd place in CTF Contest 2 — Microsoft Innovations Club, 2026. 5th in the CSE department — VIT Chennai, 2025. Fundamentals of Deep Learning — NVIDIA, 2026. The Complete Full-Stack Web Development Bootcamp — Udemy, Feb 2026. Supervised ML: Regression and Classification — DeepLearning.AI and Stanford, Jan 2026">
+    <img src="./assets/milestones.svg" width="100%" alt="LeetCode 1600+, CodeChef 1400+. 2nd place in Code-O-Fiesta — CodeChef VIT Chennai, 2026. 2nd place in CTF Contest 2 — Microsoft Innovations Club, 2026. 5th in the CSE department — VIT Chennai, 2025. Fundamentals of Deep Learning — NVIDIA, 2026. The Complete Full-Stack Web Development Bootcamp — Udemy, Feb 2026. Supervised ML: Regression and Classification — DeepLearning.AI and Stanford, Jan 2026">
   </picture>
 </p>
 

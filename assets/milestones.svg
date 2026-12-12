@@ -2,14 +2,11 @@
 <title>Programming contests, academics and certifications</title>
 <defs><clipPath id="bounds"><rect width="1120" height="552" rx="22"/></clipPath></defs><g clip-path="url(#bounds)">
 <rect x="0" y="0" width="1120" height="552" rx="0" fill="#0c1526" stroke="none" stroke-width="1"/>
-<text x="187" y="74" fill="#75bbff" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-1">1600+</text>
-<text x="187" y="109" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" letter-spacing="0">LeetCode</text>
-<path d="M373 38v76" fill="none" stroke="#24334b" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="560" y="74" fill="#75bbff" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-1">1400+</text>
-<text x="560" y="109" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" letter-spacing="0">CodeChef</text>
-<path d="M747 38v76" fill="none" stroke="#24334b" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="933" y="74" fill="#75bbff" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-1">9.27</text>
-<text x="933" y="109" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" letter-spacing="0">CGPA / 10</text>
+<text x="280" y="74" fill="#75bbff" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-1">1600+</text>
+<text x="280" y="109" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" letter-spacing="0">LeetCode</text>
+<path d="M560 38v76" fill="none" stroke="#24334b" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="840" y="74" fill="#75bbff" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-1">1400+</text>
+<text x="840" y="109" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" letter-spacing="0">CodeChef</text>
 <path d="M36 150H1084" fill="none" stroke="#24334b" stroke-width="1.8" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="36" y="198" fill="#75bbff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" letter-spacing="1.5">HIGHLIGHTS</text>
 <circle cx="47" cy="244" r="9" fill="#172d50" stroke="#75bbff" stroke-width="2"/>

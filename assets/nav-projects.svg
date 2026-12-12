@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 62" width="210" height="62">
+<title>Projects</title>
+<defs><clipPath id="bounds"><rect width="210" height="62" rx="22"/></clipPath></defs><g clip-path="url(#bounds)">
+<rect x="0" y="0" width="210" height="62" rx="0" fill="#0c1526" stroke="none" stroke-width="1"/>
+<style>.small{display:none}@media(max-width:114px){.full{display:none}.small{display:inline}}</style><g class="full">
+<g transform="translate(42 31)">
+<path d="M-14 -8Q-14 -11 -11 -11H-4L0 -7H11Q14 -7 14 -4V8Q14 11 11 11H-11Q-14 11 -14 8ZM-14 -2H14" fill="none" stroke="#63dec4" stroke-width="2.3" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="68" y="39" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0">Projects</text>
+</g>
+<g class="small">
+<text x="105" y="42" fill="#63dec4" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="0">Projects</text>
+</g>
+</g>
+<rect x="0.8" y="0.8" width="208.4" height="60.4" rx="21" fill="none" stroke="#24334b" stroke-width="1.6"/>
+</svg>

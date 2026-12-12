@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 204" width="375" height="204">
+<title>CAES-RAG</title>
+<defs><clipPath id="bounds"><rect width="375" height="204" rx="22"/></clipPath></defs><g clip-path="url(#bounds)">
+<rect x="0" y="0" width="375" height="204" rx="0" fill="#0c1526" stroke="none" stroke-width="1"/>
+<text x="22" y="42" fill="#b79aff" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="1.5">CAES-RAG</text>
+<path d="M329 41l17 -17m-16 0h16v16" fill="none" stroke="#b79aff" stroke-width="2.5" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="22" y="93" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="start" letter-spacing="-0.8">When should a</text>
+<text x="22" y="130" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="start" letter-spacing="-0.8">search system stop</text>
+<text x="22" y="167" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="start" letter-spacing="-0.8">looking for evidence?</text>
+</g>
+<rect x="0.8" y="0.8" width="373.4" height="202.4" rx="21" fill="none" stroke="#24334b" stroke-width="1.6"/>
+</svg>
