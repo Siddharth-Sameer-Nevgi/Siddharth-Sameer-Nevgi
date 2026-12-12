@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 967" width="620" height="967">
+<title>Programming contests, academics and certifications</title>
+<defs><clipPath id="bounds"><rect width="620" height="967" rx="22"/></clipPath></defs><g clip-path="url(#bounds)">
+<rect x="0" y="0" width="620" height="967" rx="0" fill="#0c1526" stroke="none" stroke-width="1"/>
+<text x="103" y="74" fill="#75bbff" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-1">1600+</text>
+<text x="103" y="109" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" letter-spacing="0">LeetCode</text>
+<path d="M207 38v76" fill="none" stroke="#24334b" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="310" y="74" fill="#75bbff" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-1">1400+</text>
+<text x="310" y="109" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" letter-spacing="0">CodeChef</text>
+<path d="M413 38v76" fill="none" stroke="#24334b" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="517" y="74" fill="#75bbff" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-1">9.27</text>
+<text x="517" y="109" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" letter-spacing="0">CGPA / 10</text>
+<path d="M36 150H584" fill="none" stroke="#24334b" stroke-width="1.8" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="36" y="198" fill="#75bbff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" letter-spacing="1.5">HIGHLIGHTS</text>
+<circle cx="47" cy="244" r="9" fill="#172d50" stroke="#75bbff" stroke-width="2"/>
+<circle cx="47" cy="244" r="3" fill="#75bbff" stroke="none" stroke-width="1"/>
+<path d="M47 260v70" fill="none" stroke="#24334b" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="75" y="253" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">2nd place in Code-O-Fiesta</text>
+<text x="75" y="284" fill="#a0b4cf" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">CodeChef VIT Chennai   ·   2026</text>
+<circle cx="47" cy="348" r="9" fill="#172d50" stroke="#75bbff" stroke-width="2"/>
+<circle cx="47" cy="348" r="3" fill="#75bbff" stroke="none" stroke-width="1"/>
+<path d="M47 364v70" fill="none" stroke="#24334b" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="75" y="357" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">2nd place in CTF Contest 2</text>
+<text x="75" y="388" fill="#a0b4cf" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">Microsoft Innovations Club   ·   2026</text>
+<circle cx="47" cy="452" r="9" fill="#172d50" stroke="#75bbff" stroke-width="2"/>
+<circle cx="47" cy="452" r="3" fill="#75bbff" stroke="none" stroke-width="1"/>
+<text x="75" y="461" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">5th in the CSE department</text>
+<text x="75" y="492" fill="#a0b4cf" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">VIT Chennai   ·   2025</text>
+<text x="36" y="560" fill="#75bbff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" letter-spacing="1.5">CERTIFICATIONS</text>
+<path d="M36 597l12 -6 12 6v12l-12 6 -12 -6Z" fill="none" stroke="#75bbff" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M43 602l4 4 6 -7" fill="none" stroke="#75bbff" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="75" y="615" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">Fundamentals of Deep Learning</text>
+<text x="75" y="646" fill="#a0b4cf" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">NVIDIA   ·   2026</text>
+<path d="M36 707l12 -6 12 6v12l-12 6 -12 -6Z" fill="none" stroke="#75bbff" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M43 712l4 4 6 -7" fill="none" stroke="#75bbff" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="75" y="725" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">The Complete Full-Stack Web Development</text>
+<text x="75" y="753" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">Bootcamp</text>
+<text x="75" y="784" fill="#a0b4cf" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">Udemy   ·   Feb 2026</text>
+<path d="M36 842l12 -6 12 6v12l-12 6 -12 -6Z" fill="none" stroke="#75bbff" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M43 847l4 4 6 -7" fill="none" stroke="#75bbff" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="75" y="860" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">Supervised ML: Regression and</text>
+<text x="75" y="888" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">Classification</text>
+<text x="75" y="919" fill="#a0b4cf" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">DeepLearning.AI and Stanford   ·   Jan 2026</text>
+</g>
+<rect x="0.8" y="0.8" width="618.4" height="965.4" rx="21" fill="none" stroke="#24334b" stroke-width="1.6"/>
+</svg>

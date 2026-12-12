@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 484" width="620" height="484">
+<title>MediFlow | Hospital queues</title>
+<defs><clipPath id="bounds"><rect width="620" height="484" rx="22"/></clipPath></defs><g clip-path="url(#bounds)">
+<rect x="0" y="0" width="620" height="484" rx="0" fill="#0c1526" stroke="none" stroke-width="1"/>
+<g transform="translate(34 28) scale(.60)">
+<rect x="0" y="0" width="330" height="246" rx="18" fill="#0b3737" stroke="none" stroke-width="1"/>
+<clipPath id="art"><rect width="330" height="246" rx="18"/></clipPath><g clip-path="url(#art)">
+<defs><radialGradient id="aura"><stop stop-color="#155f56"/><stop offset="1" stop-color="#155f56" stop-opacity="0"/></radialGradient></defs>
+<circle cx="150" cy="120" r="225" fill="url(#aura)" stroke="none" stroke-width="1"/>
+<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#fff" opacity=".16"/></pattern></defs>
+<rect x="0" y="0" width="330" height="246" rx="0" fill="url(#dots)" stroke="none" stroke-width="1"/>
+<g transform="translate(75 34)">
+<rect x="0" y="0" width="212" height="147" rx="16" fill="#1a5051" stroke="#63dec4" stroke-width="1.5"/>
+</g>
+<g transform="translate(56 48)">
+<rect x="0" y="0" width="212" height="147" rx="16" fill="#143d40" stroke="#63dec4" stroke-width="1.5"/>
+</g>
+<g transform="translate(37 62)">
+<rect x="0" y="0" width="212" height="147" rx="16" fill="#0b242a" stroke="#63dec4" stroke-width="1.5"/>
+<text x="20" y="36" fill="#63dec4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0">Now serving</text>
+<path d="M19 54H192" fill="none" stroke="#285353" stroke-width="1.5" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="18" y="116" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" text-anchor="start" letter-spacing="-2">A17</text>
+<path d="M125 96h14l7 -12 10 24 10 -42 9 30h20" fill="none" stroke="#63dec4" stroke-width="3" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+</g>
+<text x="255" y="86" fill="#63dec4" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" letter-spacing="1.5">HOSPITAL QUEUES</text>
+<text x="253" y="136" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" text-anchor="start" letter-spacing="-1">MediFlow</text>
+<path d="M562 53l17 -17m-16 0h16v16" fill="none" stroke="#63dec4" stroke-width="2.5" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="34" y="222" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Patients can book appointments and follow their</text>
+<text x="34" y="254" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">place in line. A PostgreSQL lock keeps two</text>
+<text x="34" y="286" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">patients from getting the same queue number</text>
+<text x="34" y="318" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">when they book at the same time.</text>
+<text x="34" y="369" fill="#63dec4" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">Next.js   ·   TypeScript   ·   PostgreSQL   ·   Socket.IO</text>
+<path d="M34 398H586" fill="none" stroke="#24334b" stroke-width="1.6" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="34" y="445" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0">10 concurrent bookings, 10 distinct queue numbers</text>
+</g>
+<rect x="0.8" y="0.8" width="618.4" height="482.4" rx="21" fill="none" stroke="#24334b" stroke-width="1.6"/>
+</svg>

@@ -1,4 +1,9 @@
-<p align="center"><img width="100%" src="./assets/profile.svg" alt="Siddharth Sameer Nevgi — Software Developer in Chennai, India"></p>
+<p>
+  <picture>
+    <source media="(max-width: 700px)" srcset="./assets/hero-mobile.svg">
+    <img src="./assets/hero.svg" width="100%" alt="Siddharth Sameer Nevgi · Software Developer · Chennai, India · VIT Chennai, CSE 2028">
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://siddharth-sameer-nevgi.github.io/Portfolio/"><img width="32%" src="./assets/portfolio.svg" alt="Portfolio"></a>
@@ -6,76 +11,84 @@
   <a href="mailto:siddharthnevgi@gmail.com"><img width="32%" src="./assets/email.svg" alt="Email Siddharth"></a>
 </p>
 
-<a name="about"></a>
 <p align="center">
-  <a href="#about"><img width="20%" src="./assets/tabs/about-active.svg" alt="About"></a><a href="#stack"><img width="20%" src="./assets/tabs/stack.svg" alt="Stack"></a><a href="#projects"><img width="20%" src="./assets/tabs/projects.svg" alt="Projects"></a><a href="#log"><img width="20%" src="./assets/tabs/log.svg" alt="Log"></a><a href="#stats"><img width="20%" src="./assets/tabs/stats.svg" alt="Stats"></a>
+  <a href="#about">About</a> &nbsp; / &nbsp; <a href="#projects">Projects</a> &nbsp; / &nbsp; <a href="#stack">Stack</a> &nbsp; / &nbsp; <a href="#log">Log</a> &nbsp; / &nbsp; <a href="#stats">Stats</a>
 </p>
 
-<picture>
-  <source media="(max-width: 700px)" srcset="./assets/about-mobile.svg">
-  <img width="100%" src="./assets/about.svg" alt="I’m Siddharth, a software developer studying computer science at VIT Chennai, class of 2028. I build real-time apps, experiment with embedded systems and compete in programming contests.">
-</picture>
+## About
 
-<a name="stack"></a>
-<p align="center">
-  <a href="#about"><img width="20%" src="./assets/tabs/about.svg" alt="About"></a><a href="#stack"><img width="20%" src="./assets/tabs/stack-active.svg" alt="Stack"></a><a href="#projects"><img width="20%" src="./assets/tabs/projects.svg" alt="Projects"></a><a href="#log"><img width="20%" src="./assets/tabs/log.svg" alt="Log"></a><a href="#stats"><img width="20%" src="./assets/tabs/stats.svg" alt="Stats"></a>
+I’m Siddharth. I build real-time web apps and compete on CodeChef and LeetCode. Two questions I’ve explored in my projects are [how to handle simultaneous bookings](https://github.com/Siddharth-Sameer-Nevgi/mediflow#concurrency) and [when a search system should stop looking for more evidence](https://github.com/Siddharth-Sameer-Nevgi/CAES-RAG/blob/main/docs/DECISIONS.md).
+
+```ts
+const siddharth = {
+  degree: "B.Tech in Computer Science",
+  university: "VIT Chennai",
+  classOf: 2028,
+  interests: [
+    "Concurrency",
+    "Algorithms",
+    "Information retrieval",
+  ],
+}
+```
+
+## Projects
+
+<p>
+  <a href="https://github.com/Siddharth-Sameer-Nevgi/mediflow"><picture>
+    <source media="(max-width: 700px)" srcset="./assets/mediflow-mobile.svg">
+    <img src="./assets/mediflow.svg" width="100%" alt="MediFlow — Patients can book appointments and follow their place in line. A PostgreSQL lock keeps two patients from getting the same queue number when they book at the same time. 10 concurrent bookings, 10 distinct queue numbers. Next.js   ·   TypeScript   ·   PostgreSQL   ·   Socket.IO">
+  </picture></a>
 </p>
 
-<picture>
-  <source media="(max-width: 700px)" srcset="./assets/stack-mobile.svg">
-  <img width="100%" src="./assets/stack.svg" alt="Languages: C++, Python, TypeScript, JavaScript, C · Frontend: React, Next.js, Tailwind, HTML, CSS · Backend: Node.js, Express, Socket.IO, PostgreSQL, MongoDB · Tools: Git, Docker, Linux, Postman, Vercel">
-</picture>
-
-<a name="projects"></a>
-<p align="center">
-  <a href="#about"><img width="20%" src="./assets/tabs/about.svg" alt="About"></a><a href="#stack"><img width="20%" src="./assets/tabs/stack.svg" alt="Stack"></a><a href="#projects"><img width="20%" src="./assets/tabs/projects-active.svg" alt="Projects"></a><a href="#log"><img width="20%" src="./assets/tabs/log.svg" alt="Log"></a><a href="#stats"><img width="20%" src="./assets/tabs/stats.svg" alt="Stats"></a>
+<p>
+  <a href="https://github.com/Siddharth-Sameer-Nevgi/ChtrHub"><picture>
+    <source media="(max-width: 700px)" srcset="./assets/chtrhub-mobile.svg">
+    <img src="./assets/chtrhub.svg" width="100%" alt="ChtrHub — People join private chat rooms with a room ID. I moved live messages to a dedicated Socket.IO server so conversations run independently of the Next.js API. Email verification and room-based messaging. Next.js   ·   Socket.IO   ·   MongoDB   ·   NextAuth">
+  </picture></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Siddharth-Sameer-Nevgi/mediflow"><img width="396" src="./assets/mediflow.svg" alt="MediFlow: Patients book appointments and follow their place in a hospital queue as doctors call the next patient. 10 simultaneous requests, 10 unique tokens."></a>
-  <a href="https://github.com/Siddharth-Sameer-Nevgi/Esp32LoadBal"><img width="396" src="./assets/esp32loadbal.svg" alt="ESP32 Load Balancer: An ESP32 routes requests between servers. I tested how three strategies respond when one server slows down. Q-learning vs. round robin vs. EMA."></a>
+<p>
+  <a href="https://github.com/Siddharth-Sameer-Nevgi/CAES-RAG"><picture>
+    <source media="(max-width: 700px)" srcset="./assets/caes-rag-mobile.svg">
+    <img src="./assets/caes-rag.svg" width="100%" alt="CAES-RAG — When is another search worth the cost? The system weighs how much new evidence a search might uncover against the cost of fetching it. Tested on 150 held-out questions. Python   ·   Gemini   ·   HotpotQA">
+  </picture></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Siddharth-Sameer-Nevgi/ChtrHub"><img width="396" src="./assets/chtrhub.svg" alt="ChtrHub: Users can create private rooms and chat in real time. A separate Socket.IO server delivers messages. Email verification and private room IDs."></a>
-  <a href="https://github.com/Siddharth-Sameer-Nevgi/CAES-RAG"><img width="396" src="./assets/caes-rag.svg" alt="CAES-RAG: Should a model search again? This system weighs the likely gain in evidence against the cost of another search. 150 questions in the held-out test set."></a>
+<p>
+  <a href="https://github.com/Siddharth-Sameer-Nevgi/CacheNest"><picture>
+    <source media="(max-width: 700px)" srcset="./assets/cachenest-mobile.svg">
+    <img src="./assets/cachenest.svg" width="100%" alt="CacheNest — Organise tasks by priority, category and due date. A single click sends any task to Google Calendar so deadlines appear alongside existing events. Google Calendar sync with OAuth 2.0. Next.js   ·   MongoDB   ·   Mongoose   ·   OAuth 2.0">
+  </picture></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Siddharth-Sameer-Nevgi/ToVoice"><img width="396" src="./assets/tovoice.svg" alt="ToVoice: Turn Markdown into narration and follow each word as it plays. Click a word to jump to that point in the recording. Offline playback and synthesis on CPU."></a>
-  <a href="https://github.com/Siddharth-Sameer-Nevgi/CacheNest"><img width="396" src="./assets/cachenest.svg" alt="CacheNest: Organise tasks by priority and due date, then send them to Google Calendar without leaving the app. Sync tasks to calendar events in one click."></a>
+## Stack
+
+<p>
+  <picture>
+    <source media="(max-width: 700px)" srcset="./assets/stack-mobile.svg">
+    <img src="./assets/stack.svg" width="100%" alt="Languages: C++, Python, TypeScript, JavaScript, C · Frontend: React, Next.js, Tailwind, HTML, CSS · Backend: Node.js, Express, Socket.IO, PostgreSQL, MongoDB · Tools: Git, Docker, Linux, Postman, Vercel">
+  </picture>
 </p>
 
-<a name="log"></a>
-<p align="center">
-  <a href="#about"><img width="20%" src="./assets/tabs/about.svg" alt="About"></a><a href="#stack"><img width="20%" src="./assets/tabs/stack.svg" alt="Stack"></a><a href="#projects"><img width="20%" src="./assets/tabs/projects.svg" alt="Projects"></a><a href="#log"><img width="20%" src="./assets/tabs/log-active.svg" alt="Log"></a><a href="#stats"><img width="20%" src="./assets/tabs/stats.svg" alt="Stats"></a>
+## Log
+
+I joined the competitive programming team at **Microsoft Innovations Club, VIT Chennai** in August 2025. I mentor students in data structures and algorithms and help organise technical events.
+
+<p>
+  <picture>
+    <source media="(max-width: 700px)" srcset="./assets/milestones-mobile.svg">
+    <img src="./assets/milestones.svg" width="100%" alt="LeetCode 1600+, CodeChef 1400+, CGPA 9.27/10. 2nd place in Code-O-Fiesta — CodeChef VIT Chennai, 2026. 2nd place in CTF Contest 2 — Microsoft Innovations Club, 2026. 5th in the CSE department — VIT Chennai, 2025. Fundamentals of Deep Learning — NVIDIA, 2026. The Complete Full-Stack Web Development Bootcamp — Udemy, Feb 2026. Supervised ML: Regression and Classification — DeepLearning.AI and Stanford, Jan 2026">
+  </picture>
 </p>
 
-<p><picture>
-  <source media="(max-width: 700px)" srcset="./assets/experience-mobile.svg">
-  <img width="100%" src="./assets/experience.svg" alt="Microsoft Innovations Club, VIT Chennai, since August 2025. I mentor students in data structures and algorithms and help organise technical events.">
-</picture></p>
+## Stats
 
-<p><picture>
-  <source media="(max-width: 700px)" srcset="./assets/awards-mobile.svg">
-  <img width="100%" src="./assets/awards.svg" alt="Second place at Code-O-Fiesta and CTF Contest 2 in 2026. Department rank 5 in CSE in 2025. LeetCode 1600+, CodeChef 1400+, CGPA 9.27/10.">
-</picture></p>
-
-<picture>
-  <source media="(max-width: 700px)" srcset="./assets/certs-mobile.svg">
-  <img width="100%" src="./assets/certs.svg" alt="Certifications: NVIDIA Fundamentals of Deep Learning 2026. DeepLearning.AI + Stanford Supervised ML: Regression and Classification JAN 2026. Udemy The Complete Full-Stack Web Development Bootcamp FEB 2026">
-</picture>
-
-<a name="stats"></a>
-<p align="center">
-  <a href="#about"><img width="20%" src="./assets/tabs/about.svg" alt="About"></a><a href="#stack"><img width="20%" src="./assets/tabs/stack.svg" alt="Stack"></a><a href="#projects"><img width="20%" src="./assets/tabs/projects.svg" alt="Projects"></a><a href="#log"><img width="20%" src="./assets/tabs/log.svg" alt="Log"></a><a href="#stats"><img width="20%" src="./assets/tabs/stats-active.svg" alt="Stats"></a>
+<p>
+  <a href="https://github.com/Siddharth-Sameer-Nevgi?tab=overview"><picture>
+    <source media="(max-width: 700px)" srcset="./assets/activity-mobile.svg">
+    <img src="./assets/activity.svg" width="100%" alt="GitHub activity as of 12 Dec 2026. Contributions: 144, Active days: 30, Longest streak: 3 days, Best day: 53, Public repos: 21">
+  </picture></a>
 </p>
 
-<a href="https://github.com/Siddharth-Sameer-Nevgi?tab=overview">
-<picture>
-  <source media="(max-width: 700px)" srcset="./assets/stats-mobile.svg">
-  <img width="100%" src="./assets/stats.svg" alt="GitHub activity as of 12 Dec 2026. Contributions: 143, Active days: 30, Longest streak: 3 days, Best day: 53, Public repos: 21">
-</picture>
-</a>
-
-<!-- Technology logos from https://simpleicons.org/ · Project layout inspired by https://github.com/aixisstudio/github-profile-templates -->
+<!-- Technology logos from Simple Icons (https://simpleicons.org/). -->

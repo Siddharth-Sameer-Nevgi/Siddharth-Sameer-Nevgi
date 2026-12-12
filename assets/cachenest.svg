@@ -1,38 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 378" width="504" height="378" fill="#201f1b">
-<title>CacheNest</title>
-<rect x="7" y="7" width="494" height="357" fill="#201f1b" stroke="#201f1b" stroke-width="0"/>
-<rect x="2" y="2" width="494" height="357" fill="#fff9ed" stroke="#201f1b" stroke-width="2.5"/>
-<path d="M2 36h494" stroke="#201f1b" stroke-width="2" fill="none" stroke-dasharray="none"/>
-<path d="M10 12H183.15M314.85 12H488" stroke="#201f1b" stroke-width="1.45" fill="none" stroke-dasharray="none"/>
-<path d="M10 17H183.15M314.85 17H488" stroke="#201f1b" stroke-width="1.45" fill="none" stroke-dasharray="none"/>
-<path d="M10 22H183.15M314.85 22H488" stroke="#201f1b" stroke-width="1.45" fill="none" stroke-dasharray="none"/>
-<path d="M10 27H183.15M314.85 27H488" stroke="#201f1b" stroke-width="1.45" fill="none" stroke-dasharray="none"/>
-<rect x="16" y="11" width="16" height="16" fill="#fff9ed" stroke="#201f1b" stroke-width="2"/>
-<text x="249.0" y="25" fill="#201f1b" font-family="Courier New, Liberation Mono, monospace" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0">project_06</text>
-<rect x="450" y="4" width="44" height="30" fill="#fff9ed" stroke="#201f1b" stroke-width="0"/>
-<path d="M466 25l14 -14m-13 0h13v13" stroke="#201f1b" stroke-width="3" fill="none" stroke-dasharray="none"/>
-<rect x="23" y="54" width="129.2" height="25" fill="#b53415" stroke="#201f1b" stroke-width="0"/>
-<text x="32" y="72" fill="#fff9ed" font-family="Courier New, Liberation Mono, monospace" font-size="15" font-weight="700" text-anchor="start" letter-spacing="0">PRODUCTIVITY</text>
-<text x="22" y="115" fill="#201f1b" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" text-anchor="start" letter-spacing="-0.6">CacheNest</text>
-<text x="23" y="145" fill="#201f1b" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Organise tasks by priority and due date, then send</text>
-<text x="23" y="169" fill="#201f1b" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">them to Google Calendar without leaving the app.</text>
-<rect x="24" y="222" width="64.4" height="34" fill="#f4eddf" stroke="#201f1b" stroke-width="2"/>
-<text x="56.2" y="245" fill="#201f1b" font-family="Courier New, Liberation Mono, monospace" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0">Task</text>
-<path d="M94.4 239h26m-7 -6l7 6 -7 6" stroke="#201f1b" stroke-width="2" fill="none" stroke-dasharray="none"/>
-<rect x="126.4" y="222" width="74.0" height="34" fill="#f4eddf" stroke="#201f1b" stroke-width="2"/>
-<text x="163.4" y="245" fill="#201f1b" font-family="Courier New, Liberation Mono, monospace" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0">OAuth</text>
-<path d="M206.4 239h26m-7 -6l7 6 -7 6" stroke="#201f1b" stroke-width="2" fill="none" stroke-dasharray="none"/>
-<rect x="238.4" y="222" width="102.8" height="34" fill="#f7aa38" stroke="#201f1b" stroke-width="2"/>
-<text x="289.8" y="245" fill="#201f1b" font-family="Courier New, Liberation Mono, monospace" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0">Calendar</text>
-<rect x="24" y="277" width="79" height="28" fill="#fff9ed" stroke="#201f1b" stroke-width="1.6"/>
-<text x="63.5" y="296" fill="#201f1b" font-family="Courier New, Liberation Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0">Next.js</text>
-<rect x="112" y="277" width="79" height="28" fill="#fff9ed" stroke="#201f1b" stroke-width="1.6"/>
-<text x="151.5" y="296" fill="#201f1b" font-family="Courier New, Liberation Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0">MongoDB</text>
-<rect x="200" y="277" width="88" height="28" fill="#fff9ed" stroke="#201f1b" stroke-width="1.6"/>
-<text x="244.0" y="296" fill="#201f1b" font-family="Courier New, Liberation Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0">Mongoose</text>
-<rect x="297" y="277" width="97" height="28" fill="#fff9ed" stroke="#201f1b" stroke-width="1.6"/>
-<text x="345.5" y="296" fill="#201f1b" font-family="Courier New, Liberation Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0">OAuth 2.0</text>
-<rect x="2" y="321" width="494" height="39" fill="#201f1b" stroke="#201f1b" stroke-width="0"/>
-<rect x="23" y="337" width="9" height="9" fill="#f7aa38" stroke="#201f1b" stroke-width="0"/>
-<text x="44" y="346" fill="#fff9ed" font-family="Courier New, Liberation Mono, monospace" font-size="16" font-weight="700" text-anchor="start" letter-spacing="0">Sync tasks to calendar events in one click</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 302" width="1120" height="302">
+<title>CacheNest | Task management</title>
+<defs><clipPath id="bounds"><rect width="1120" height="302" rx="22"/></clipPath></defs><g clip-path="url(#bounds)">
+<rect x="0" y="0" width="1120" height="302" rx="0" fill="#0c1526" stroke="none" stroke-width="1"/>
+<g transform="translate(28 28)">
+<rect x="0" y="0" width="330" height="246" rx="18" fill="#412933" stroke="none" stroke-width="1"/>
+<clipPath id="art"><rect width="330" height="246" rx="18"/></clipPath><g clip-path="url(#art)">
+<defs><radialGradient id="aura"><stop stop-color="#875038"/><stop offset="1" stop-color="#875038" stop-opacity="0"/></radialGradient></defs>
+<circle cx="150" cy="120" r="225" fill="url(#aura)" stroke="none" stroke-width="1"/>
+<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#fff" opacity=".16"/></pattern></defs>
+<rect x="0" y="0" width="330" height="246" rx="0" fill="url(#dots)" stroke="none" stroke-width="1"/>
+<rect x="83" y="43" width="207" height="154" rx="15" fill="#302230" stroke="#ffb782" stroke-width="1.6"/>
+<rect x="83" y="43" width="207" height="41" rx="13" fill="#ffb782" stroke="none" stroke-width="1"/>
+<rect x="83" y="65" width="207" height="18" rx="0" fill="#ffb782" stroke="none" stroke-width="1"/>
+<rect x="123" y="31" width="9" height="26" rx="4" fill="#f4f8ff" stroke="none" stroke-width="1"/>
+<rect x="243" y="31" width="9" height="26" rx="4" fill="#f4f8ff" stroke="none" stroke-width="1"/>
+<rect x="105" y="99" width="18" height="16" rx="4" fill="#624451" stroke="none" stroke-width="1"/>
+<rect x="105" y="129" width="18" height="16" rx="4" fill="#624451" stroke="none" stroke-width="1"/>
+<rect x="105" y="159" width="18" height="16" rx="4" fill="#624451" stroke="none" stroke-width="1"/>
+<rect x="141" y="99" width="18" height="16" rx="4" fill="#624451" stroke="none" stroke-width="1"/>
+<rect x="141" y="129" width="18" height="16" rx="4" fill="#624451" stroke="none" stroke-width="1"/>
+<rect x="141" y="159" width="18" height="16" rx="4" fill="#624451" stroke="none" stroke-width="1"/>
+<rect x="177" y="99" width="18" height="16" rx="4" fill="#624451" stroke="none" stroke-width="1"/>
+<rect x="177" y="129" width="18" height="16" rx="4" fill="#624451" stroke="none" stroke-width="1"/>
+<rect x="177" y="159" width="18" height="16" rx="4" fill="#ffb782" stroke="none" stroke-width="1"/>
+<rect x="213" y="99" width="18" height="16" rx="4" fill="#624451" stroke="none" stroke-width="1"/>
+<rect x="213" y="129" width="18" height="16" rx="4" fill="#ffb782" stroke="none" stroke-width="1"/>
+<rect x="213" y="159" width="18" height="16" rx="4" fill="#624451" stroke="none" stroke-width="1"/>
+<rect x="249" y="99" width="18" height="16" rx="4" fill="#624451" stroke="none" stroke-width="1"/>
+<rect x="249" y="129" width="18" height="16" rx="4" fill="#624451" stroke="none" stroke-width="1"/>
+<rect x="249" y="159" width="18" height="16" rx="4" fill="#624451" stroke="none" stroke-width="1"/>
+<circle cx="78" cy="171" r="45" fill="#382732" stroke="#fcb383" stroke-width="3"/>
+<path d="M57 171l14 13 28 -30" fill="none" stroke="#ffb782" stroke-width="7" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+<text x="397" y="48" fill="#ffb782" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" letter-spacing="1.5">TASK MANAGEMENT</text>
+<text x="395" y="94" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="41" font-weight="700" text-anchor="start" letter-spacing="-1">CacheNest</text>
+<path d="M1058 57l17 -17m-16 0h16v16" fill="none" stroke="#ffb782" stroke-width="2.5" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="397" y="134" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" letter-spacing="0">Organise tasks by priority, category and due date. A single</text>
+<text x="397" y="161" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" letter-spacing="0">click sends any task to Google Calendar so deadlines appear</text>
+<text x="397" y="188" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" letter-spacing="0">alongside existing events.</text>
+<text x="397" y="228" fill="#ffb782" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">Next.js   ·   MongoDB   ·   Mongoose   ·   OAuth 2.0</text>
+<path d="M397 247H1080" fill="none" stroke="#24334b" stroke-width="1.5" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="397" y="277" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">Google Calendar sync with OAuth 2.0</text>
+</g>
+<rect x="0.8" y="0.8" width="1118.4" height="300.4" rx="21" fill="none" stroke="#24334b" stroke-width="1.6"/>
 </svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 484" width="620" height="484">
+<title>CAES-RAG | Information retrieval</title>
+<defs><clipPath id="bounds"><rect width="620" height="484" rx="22"/></clipPath></defs><g clip-path="url(#bounds)">
+<rect x="0" y="0" width="620" height="484" rx="0" fill="#0c1526" stroke="none" stroke-width="1"/>
+<g transform="translate(34 28) scale(.60)">
+<rect x="0" y="0" width="330" height="246" rx="18" fill="#302359" stroke="none" stroke-width="1"/>
+<clipPath id="art"><rect width="330" height="246" rx="18"/></clipPath><g clip-path="url(#art)">
+<defs><radialGradient id="aura"><stop stop-color="#543990"/><stop offset="1" stop-color="#543990" stop-opacity="0"/></radialGradient></defs>
+<circle cx="150" cy="120" r="225" fill="url(#aura)" stroke="none" stroke-width="1"/>
+<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#fff" opacity=".16"/></pattern></defs>
+<rect x="0" y="0" width="330" height="246" rx="0" fill="url(#dots)" stroke="none" stroke-width="1"/>
+<path d="M58 126L153 54" fill="none" stroke="#c5a6ff" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M58 126L150 191" fill="none" stroke="#c5a6ff" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M153 54L264 123" fill="none" stroke="#c5a6ff" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150 191L264 123" fill="none" stroke="#c5a6ff" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M58 126L264 123" fill="none" stroke="#c5a6ff" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="133" y="30" width="40" height="48" rx="7" fill="#261b48" stroke="#c5a6ff" stroke-width="2"/>
+<path d="M143 46h20m-20 8h20m-20 8h10" fill="none" stroke="#c5a6ff" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="130" y="167" width="40" height="48" rx="7" fill="#261b48" stroke="#c5a6ff" stroke-width="2"/>
+<path d="M140 183h20m-20 8h20m-20 8h10" fill="none" stroke="#c5a6ff" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="144" y="101" width="40" height="48" rx="7" fill="#261b48" stroke="#c5a6ff" stroke-width="2"/>
+<path d="M154 117h20m-20 8h20m-20 8h10" fill="none" stroke="#c5a6ff" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="58" cy="126" r="28" fill="#221740" stroke="#c5a6ff" stroke-width="2"/>
+<circle cx="55" cy="123" r="10" fill="none" stroke="#c5a6ff" stroke-width="3"/>
+<path d="M62 131l8 8" fill="none" stroke="#c5a6ff" stroke-width="3" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="264" cy="123" r="28" fill="#c5a6ff" stroke="none" stroke-width="1"/>
+<path d="M252 122l9 9 16 -18" fill="none" stroke="#2b1d49" stroke-width="4" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+<text x="255" y="86" fill="#c5a6ff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" letter-spacing="1.5">INFORMATION RETRIEVAL</text>
+<text x="253" y="136" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" text-anchor="start" letter-spacing="-1">CAES-RAG</text>
+<path d="M562 53l17 -17m-16 0h16v16" fill="none" stroke="#c5a6ff" stroke-width="2.5" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="34" y="222" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">When is another search worth the cost? The</text>
+<text x="34" y="254" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">system weighs how much new evidence a search</text>
+<text x="34" y="286" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">might uncover against the cost of fetching it.</text>
+<text x="34" y="369" fill="#c5a6ff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">Python   ·   Gemini   ·   HotpotQA</text>
+<path d="M34 398H586" fill="none" stroke="#24334b" stroke-width="1.6" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="34" y="445" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0">Tested on 150 held-out questions</text>
+</g>
+<rect x="0.8" y="0.8" width="618.4" height="482.4" rx="21" fill="none" stroke="#24334b" stroke-width="1.6"/>
+</svg>

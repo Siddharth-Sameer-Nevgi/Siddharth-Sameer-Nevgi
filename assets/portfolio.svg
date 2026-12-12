@@ -1,18 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 294 78" width="294" height="78" fill="#201f1b">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 332 79" width="332" height="79">
 <title>Portfolio</title>
-<rect x="6" y="6" width="287" height="71" fill="#201f1b" stroke="#201f1b" stroke-width="0"/>
-<rect x="1.5" y="1.5" width="287" height="71" fill="#fff9ed" stroke="#201f1b" stroke-width="3"/>
-<rect x="3" y="3" width="67" height="68" fill="#176e6b" stroke="#201f1b" stroke-width="0"/>
-<path d="M70 2v69" stroke="#201f1b" stroke-width="2" fill="none" stroke-dasharray="none"/>
-<circle cx="36" cy="37" r="20" fill="none" stroke="#201f1b" stroke-width="0"/>
-<ellipse cx="36" cy="37" rx="20" ry="20" fill="none" stroke="#fff9ed" stroke-width="3"/><ellipse cx="36" cy="37" rx="9" ry="20" fill="none" stroke="#fff9ed" stroke-width="2.5"/>
-<path d="M16 37h40m-37 -10h34M19 47h34" stroke="#fff9ed" stroke-width="2" fill="none" stroke-dasharray="none"/>
-<style>.small{display:none}@media (max-width:170px){.full{display:none}.small{display:inline}}</style><g class="small">
-<text x="166" y="47" fill="#201f1b" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="-1">Portfolio</text>
+<defs><clipPath id="bounds"><rect width="332" height="79" rx="22"/></clipPath></defs><g clip-path="url(#bounds)">
+<rect x="0" y="0" width="332" height="79" rx="0" fill="#101e34" stroke="none" stroke-width="1"/>
+<g transform="translate(33 23)">
+<circle cx="16" cy="16" r="16" fill="none" stroke="#75bbff" stroke-width="2.4"/>
+<path d="M0 16h32M16 0C5 10 5 22 16 32C27 22 27 10 16 0" fill="none" stroke="#75bbff" stroke-width="2.2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
-<g class="full">
-<text x="87" y="35" fill="#201f1b" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">Portfolio</text>
-<text x="87" y="56" fill="#201f1b" font-family="Courier New, Liberation Mono, monospace" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0">View my work</text>
+<text x="84" y="50" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" text-anchor="start" letter-spacing="0">Portfolio</text>
+<path d="M280 48l17 -17m-16 0h16v16" fill="none" stroke="#75bbff" stroke-width="2.5" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
-<path d="M256 41l14 -14m-13 0h13v13" stroke="#201f1b" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<rect x="0.8" y="0.8" width="330.4" height="77.4" rx="21" fill="none" stroke="#24334b" stroke-width="1.6"/>
 </svg>

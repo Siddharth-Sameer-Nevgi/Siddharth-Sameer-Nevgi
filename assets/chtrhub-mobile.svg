@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 484" width="620" height="484">
+<title>ChtrHub | Private messaging</title>
+<defs><clipPath id="bounds"><rect width="620" height="484" rx="22"/></clipPath></defs><g clip-path="url(#bounds)">
+<rect x="0" y="0" width="620" height="484" rx="0" fill="#0c1526" stroke="none" stroke-width="1"/>
+<g transform="translate(34 28) scale(.60)">
+<rect x="0" y="0" width="330" height="246" rx="18" fill="#132f64" stroke="none" stroke-width="1"/>
+<clipPath id="art"><rect width="330" height="246" rx="18"/></clipPath><g clip-path="url(#art)">
+<defs><radialGradient id="aura"><stop stop-color="#1d4990"/><stop offset="1" stop-color="#1d4990" stop-opacity="0"/></radialGradient></defs>
+<circle cx="150" cy="120" r="225" fill="url(#aura)" stroke="none" stroke-width="1"/>
+<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#fff" opacity=".16"/></pattern></defs>
+<rect x="0" y="0" width="330" height="246" rx="0" fill="url(#dots)" stroke="none" stroke-width="1"/>
+<rect x="32" y="39" width="215" height="73" rx="17" fill="#122541" stroke="#4c83d1" stroke-width="1.4"/>
+<circle cx="58" cy="64" r="11" fill="#87baff" stroke="none" stroke-width="1"/>
+<rect x="81" y="59" width="131" height="8" rx="4" fill="#badbff" stroke="none" stroke-width="1"/>
+<rect x="81" y="81" width="88" height="8" rx="4" fill="#517aac" stroke="none" stroke-width="1"/>
+<rect x="106" y="127" width="191" height="46" rx="18" fill="#448aff" stroke="none" stroke-width="1"/>
+<rect x="129" y="146" width="142" height="8" rx="4" fill="#e9f4ff" stroke="none" stroke-width="1"/>
+<rect x="32" y="183" width="76" height="32" rx="14" fill="#132947" stroke="none" stroke-width="1"/>
+<circle cx="54" cy="199" r="4" fill="#87baff" stroke="none" stroke-width="1"/>
+<circle cx="70" cy="199" r="4" fill="#87baff" stroke="none" stroke-width="1"/>
+<circle cx="86" cy="199" r="4" fill="#87baff" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<text x="255" y="86" fill="#87baff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" letter-spacing="1.5">PRIVATE MESSAGING</text>
+<text x="253" y="136" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" text-anchor="start" letter-spacing="-1">ChtrHub</text>
+<path d="M562 53l17 -17m-16 0h16v16" fill="none" stroke="#87baff" stroke-width="2.5" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="34" y="222" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">People join private chat rooms with a room ID. I</text>
+<text x="34" y="254" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">moved live messages to a dedicated Socket.IO</text>
+<text x="34" y="286" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">server so conversations run independently of the</text>
+<text x="34" y="318" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Next.js API.</text>
+<text x="34" y="369" fill="#87baff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">Next.js   ·   Socket.IO   ·   MongoDB   ·   NextAuth</text>
+<path d="M34 398H586" fill="none" stroke="#24334b" stroke-width="1.6" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="34" y="445" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0">Email verification and room-based messaging</text>
+</g>
+<rect x="0.8" y="0.8" width="618.4" height="482.4" rx="21" fill="none" stroke="#24334b" stroke-width="1.6"/>
+</svg>
