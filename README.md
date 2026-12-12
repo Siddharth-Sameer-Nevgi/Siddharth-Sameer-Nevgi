@@ -23,8 +23,8 @@
 
 <p>
   <picture>
-    <source media="(max-width: 700px)" srcset="./assets/intro-mobile.svg">
-    <img width="100%" src="./assets/intro.svg" alt="Hi, I’m Siddharth. I like figuring out how things work. My favourite way to learn is to try a small idea, see where it breaks, and compare notes with other developers.">
+    <source media="(max-width: 700px)" srcset="./assets/about-me-mobile.svg">
+    <img width="100%" src="./assets/about-me.svg" alt="Hi, I’m Siddharth. I like figuring out how things work. My favourite way to learn is to try a small idea, see where it breaks, and compare notes with other developers.">
   </picture>
 </p>
 
@@ -62,8 +62,8 @@
 
 <p>
   <picture>
-    <source media="(max-width: 700px)" srcset="./assets/stack-mobile.svg">
-    <img src="./assets/stack.svg" width="100%" alt="Languages: C++, C#, Python, TypeScript, JavaScript, C · Frontend: React, Next.js, Tailwind, HTML, CSS · Backend: Node.js, Express, Socket.IO, .NET, PostgreSQL, MongoDB · Tools: Git, Docker, Linux, Postman, Vercel">
+    <source media="(max-width: 700px)" srcset="./assets/toolkit-mobile.svg">
+    <img src="./assets/toolkit.svg" width="100%" alt="Languages: C++, C#, Python, TypeScript, JavaScript, C · Frontend: React, Next.js, Tailwind, HTML, CSS · Backend: Node.js, Express, Socket.IO, .NET, PostgreSQL, MongoDB · Tools: Git, Docker, Linux, Postman, Vercel">
   </picture>
 </p>
 
