@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300">
-<title>Siddharth Sameer Nevgi — Software Developer</title>
+<title>Siddharth Sameer Nevgi, Software Developer</title>
 <defs><clipPath id="bounds"><rect width="680" height="300" rx="22"/></clipPath></defs><g clip-path="url(#bounds)">
 <rect x="0" y="0" width="680" height="300" rx="0" fill="#080f1e" stroke="none" stroke-width="1"/>
 <desc>A server stack connects a database to a chat client, inspired by MediFlow and ChtrHub.</desc>
@@ -180,17 +180,14 @@
 </g>
 </g>
 <g transform="translate(32 44) scale(.73)">
-<path d="M1 17h38" fill="none" stroke="#75bbff" stroke-width="3" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="56" y="25" fill="#75bbff" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0.1">Software Developer</text>
-<text x="-4" y="124" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="91" font-weight="700" text-anchor="start" letter-spacing="-4">Siddharth</text>
-<text x="-4" y="213" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="91" font-weight="700" text-anchor="start" letter-spacing="-4">Sameer Nevgi</text>
+<text x="-4" y="74" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="91" font-weight="700" text-anchor="start" letter-spacing="-4">Siddharth</text>
+<text x="-4" y="163" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="91" font-weight="700" text-anchor="start" letter-spacing="-4">Sameer Nevgi</text>
+<text x="1" y="227" fill="#75bbff" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" text-anchor="start" letter-spacing="0.1">Software Developer</text>
 <g transform="translate(10 271)">
 <path d="M0 9C-3 5 -8 0 -8 -5A8 8 0 1 1 8 -5C8 0 3 5 0 9Z" fill="none" stroke="#75bbff" stroke-width="2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="0" cy="-5" r="2.8" fill="#75bbff" stroke="none" stroke-width="1"/>
 </g>
-<text x="32" y="277" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Chennai, India</text>
-<circle cx="214" cy="269" r="3" fill="#729cd9" stroke="none" stroke-width="1"/>
-<text x="235" y="277" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">VIT Chennai  /  CSE ’28</text>
+<text x="32" y="277" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" text-anchor="start" letter-spacing="0">Chennai, India</text>
 </g>
 </g>
 <rect x="0.8" y="0.8" width="678.4" height="298.4" rx="21" fill="none" stroke="#24334b" stroke-width="1.6"/>

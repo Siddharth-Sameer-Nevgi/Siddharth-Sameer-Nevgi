@@ -1,7 +1,7 @@
 <p>
   <picture>
-    <source media="(max-width: 700px)" srcset="./assets/hero-mobile.svg">
-    <img src="./assets/hero.svg" width="100%" alt="Siddharth Sameer Nevgi · Software Developer · Chennai, India · VIT Chennai, CSE 2028">
+    <source media="(max-width: 700px)" srcset="./assets/banner-mobile.svg">
+    <img src="./assets/banner.svg" width="100%" alt="Siddharth Sameer Nevgi · Software Developer · Chennai, India">
   </picture>
 </p>
 
