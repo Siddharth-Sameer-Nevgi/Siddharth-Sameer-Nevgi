@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 378" width="504" height="378" fill="#201f1b">
+<title>ChtrHub</title>
+<rect x="7" y="7" width="494" height="357" fill="#201f1b" stroke="#201f1b" stroke-width="0"/>
+<rect x="2" y="2" width="494" height="357" fill="#fff9ed" stroke="#201f1b" stroke-width="2.5"/>
+<path d="M2 36h494" stroke="#201f1b" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<path d="M10 12H183.15M314.85 12H488" stroke="#201f1b" stroke-width="1.45" fill="none" stroke-dasharray="none"/>
+<path d="M10 17H183.15M314.85 17H488" stroke="#201f1b" stroke-width="1.45" fill="none" stroke-dasharray="none"/>
+<path d="M10 22H183.15M314.85 22H488" stroke="#201f1b" stroke-width="1.45" fill="none" stroke-dasharray="none"/>
+<path d="M10 27H183.15M314.85 27H488" stroke="#201f1b" stroke-width="1.45" fill="none" stroke-dasharray="none"/>
+<rect x="16" y="11" width="16" height="16" fill="#fff9ed" stroke="#201f1b" stroke-width="2"/>
+<text x="249.0" y="25" fill="#201f1b" font-family="Courier New, Liberation Mono, monospace" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0">project_03</text>
+<rect x="450" y="4" width="44" height="30" fill="#fff9ed" stroke="#201f1b" stroke-width="0"/>
+<path d="M466 25l14 -14m-13 0h13v13" stroke="#201f1b" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<rect x="23" y="54" width="101.89999999999999" height="25" fill="#b53415" stroke="#201f1b" stroke-width="0"/>
+<text x="32" y="72" fill="#fff9ed" font-family="Courier New, Liberation Mono, monospace" font-size="15" font-weight="700" text-anchor="start" letter-spacing="0">MESSAGING</text>
+<text x="22" y="115" fill="#201f1b" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" text-anchor="start" letter-spacing="-0.6">ChtrHub</text>
+<text x="23" y="145" fill="#201f1b" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Users can create private rooms and chat in real</text>
+<text x="23" y="169" fill="#201f1b" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">time. A separate Socket.IO server delivers</text>
+<text x="23" y="193" fill="#201f1b" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">messages.</text>
+<rect x="24" y="222" width="83.6" height="34" fill="#f4eddf" stroke="#201f1b" stroke-width="2"/>
+<text x="65.8" y="245" fill="#201f1b" font-family="Courier New, Liberation Mono, monospace" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0">Verify</text>
+<path d="M113.6 239h26m-7 -6l7 6 -7 6" stroke="#201f1b" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<rect x="145.6" y="222" width="112.39999999999999" height="34" fill="#f4eddf" stroke="#201f1b" stroke-width="2"/>
+<text x="201.79999999999998" y="245" fill="#201f1b" font-family="Courier New, Liberation Mono, monospace" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0">Join room</text>
+<path d="M264.0 239h26m-7 -6l7 6 -7 6" stroke="#201f1b" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<rect x="296.0" y="222" width="64.4" height="34" fill="#f7aa38" stroke="#201f1b" stroke-width="2"/>
+<text x="328.2" y="245" fill="#201f1b" font-family="Courier New, Liberation Mono, monospace" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0">Chat</text>
+<rect x="24" y="277" width="79" height="28" fill="#fff9ed" stroke="#201f1b" stroke-width="1.6"/>
+<text x="63.5" y="296" fill="#201f1b" font-family="Courier New, Liberation Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0">Next.js</text>
+<rect x="112" y="277" width="97" height="28" fill="#fff9ed" stroke="#201f1b" stroke-width="1.6"/>
+<text x="160.5" y="296" fill="#201f1b" font-family="Courier New, Liberation Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0">Socket.IO</text>
+<rect x="218" y="277" width="79" height="28" fill="#fff9ed" stroke="#201f1b" stroke-width="1.6"/>
+<text x="257.5" y="296" fill="#201f1b" font-family="Courier New, Liberation Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0">MongoDB</text>
+<rect x="306" y="277" width="88" height="28" fill="#fff9ed" stroke="#201f1b" stroke-width="1.6"/>
+<text x="350.0" y="296" fill="#201f1b" font-family="Courier New, Liberation Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0">NextAuth</text>
+<rect x="2" y="321" width="494" height="39" fill="#201f1b" stroke="#201f1b" stroke-width="0"/>
+<rect x="23" y="337" width="9" height="9" fill="#f7aa38" stroke="#201f1b" stroke-width="0"/>
+<text x="44" y="346" fill="#fff9ed" font-family="Courier New, Liberation Mono, monospace" font-size="16" font-weight="700" text-anchor="start" letter-spacing="0">Email verification and private room IDs</text>
+</svg>

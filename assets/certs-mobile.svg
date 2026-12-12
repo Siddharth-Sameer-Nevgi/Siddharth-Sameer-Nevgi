@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 558" width="410" height="558" fill="#201f1b">
+<title>Certifications</title>
+<defs><pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".78" fill="#bfb19a"/></pattern></defs>
+<rect x="0" y="0" width="410" height="558" fill="#f4eddf" stroke="#201f1b" stroke-width="0"/>
+<rect x="0" y="0" width="410" height="558" fill="url(#dots)" stroke="#201f1b" stroke-width="0"/>
+<text x="24" y="34" fill="#201f1b" font-family="Courier New, Liberation Mono, monospace" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0">CERTIFICATIONS</text>
+<path d="M221 23H385M221 29H385" stroke="#201f1b" stroke-width="1.6" fill="none" stroke-dasharray="none"/>
+<g transform="translate(22 55)">
+<rect x="4" y="5" width="360" height="151" fill="#201f1b" stroke="#201f1b" stroke-width="0"/>
+<rect x="0" y="0" width="360" height="151" fill="#fff9ed" stroke="#201f1b" stroke-width="3"/>
+<rect x="9" y="9" width="342" height="133" fill="none" stroke="#176e6b" stroke-width="1.5"/>
+<text x="180.0" y="40" fill="#176e6b" font-family="Courier New, Liberation Mono, monospace" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0">NVIDIA</text>
+<text x="180.0" y="74" fill="#201f1b" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Fundamentals of</text>
+<text x="180.0" y="98" fill="#201f1b" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Deep Learning</text>
+<text x="180.0" y="127" fill="#176e6b" font-family="Courier New, Liberation Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0">2026</text>
+<circle cx="0" cy="78" r="8" fill="#f4eddf" stroke="#201f1b" stroke-width="2"/>
+<circle cx="360" cy="78" r="8" fill="#f4eddf" stroke="#201f1b" stroke-width="2"/>
+</g>
+<g transform="translate(22 222)">
+<rect x="4" y="5" width="360" height="151" fill="#201f1b" stroke="#201f1b" stroke-width="0"/>
+<rect x="0" y="0" width="360" height="151" fill="#fff9ed" stroke="#201f1b" stroke-width="3"/>
+<rect x="9" y="9" width="342" height="133" fill="none" stroke="#b53415" stroke-width="1.5"/>
+<text x="180.0" y="40" fill="#b53415" font-family="Courier New, Liberation Mono, monospace" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0">DeepLearning.AI + Stanford</text>
+<text x="180.0" y="74" fill="#201f1b" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Supervised ML: Regression</text>
+<text x="180.0" y="98" fill="#201f1b" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">and Classification</text>
+<text x="180.0" y="127" fill="#b53415" font-family="Courier New, Liberation Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0">JAN 2026</text>
+<circle cx="0" cy="78" r="8" fill="#f4eddf" stroke="#201f1b" stroke-width="2"/>
+<circle cx="360" cy="78" r="8" fill="#f4eddf" stroke="#201f1b" stroke-width="2"/>
+</g>
+<g transform="translate(22 389)">
+<rect x="4" y="5" width="360" height="151" fill="#201f1b" stroke="#201f1b" stroke-width="0"/>
+<rect x="0" y="0" width="360" height="151" fill="#fff9ed" stroke="#201f1b" stroke-width="3"/>
+<rect x="9" y="9" width="342" height="133" fill="none" stroke="#201f1b" stroke-width="1.5"/>
+<text x="180.0" y="40" fill="#201f1b" font-family="Courier New, Liberation Mono, monospace" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0">Udemy</text>
+<text x="180.0" y="74" fill="#201f1b" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">The Complete Full-Stack</text>
+<text x="180.0" y="98" fill="#201f1b" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Web Development Bootcamp</text>
+<text x="180.0" y="127" fill="#201f1b" font-family="Courier New, Liberation Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0">FEB 2026</text>
+<circle cx="0" cy="78" r="8" fill="#f4eddf" stroke="#201f1b" stroke-width="2"/>
+<circle cx="360" cy="78" r="8" fill="#f4eddf" stroke="#201f1b" stroke-width="2"/>
+</g>
+</svg>

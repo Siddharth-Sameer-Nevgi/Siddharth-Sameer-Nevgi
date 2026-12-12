@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 198" width="650" height="198" fill="#201f1b">
+<title>Microsoft Innovations Club</title>
+<g transform="translate(0 0)">
+<rect x="7" y="7" width="640" height="187" fill="#201f1b" stroke="#201f1b" stroke-width="0"/>
+<rect x="2" y="2" width="640" height="187" fill="#fff9ed" stroke="#201f1b" stroke-width="2.5"/>
+<path d="M2 36h640" stroke="#201f1b" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<path d="M10 12H239.68M404.32 12H634" stroke="#201f1b" stroke-width="1.45" fill="none" stroke-dasharray="none"/>
+<path d="M10 17H239.68M404.32 17H634" stroke="#201f1b" stroke-width="1.45" fill="none" stroke-dasharray="none"/>
+<path d="M10 22H239.68M404.32 22H634" stroke="#201f1b" stroke-width="1.45" fill="none" stroke-dasharray="none"/>
+<path d="M10 27H239.68M404.32 27H634" stroke="#201f1b" stroke-width="1.45" fill="none" stroke-dasharray="none"/>
+<rect x="16" y="11" width="16" height="16" fill="#fff9ed" stroke="#201f1b" stroke-width="2"/>
+<text x="322.0" y="25" fill="#201f1b" font-family="Courier New, Liberation Mono, monospace" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0">experience.log</text>
+<text x="24" y="71" fill="#176e6b" font-family="Courier New, Liberation Mono, monospace" font-size="17" font-weight="700" text-anchor="start" letter-spacing="0">AUG 2025 TO PRESENT</text>
+<text x="23" y="106" fill="#201f1b" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">Microsoft Innovations Club</text>
+<text x="23" y="137" fill="#201f1b" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Competitive programming member at VIT Chennai.</text>
+<text x="23" y="165" fill="#201f1b" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">I mentor students in algorithms and help run technical events.</text>
+</g>
+</svg>
