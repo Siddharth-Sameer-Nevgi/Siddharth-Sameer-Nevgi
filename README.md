@@ -69,7 +69,12 @@
 
 ## Log
 
-I joined the competitive programming team at **Microsoft Innovations Club, VIT Chennai** in August 2025. I mentor students in data structures and algorithms and help organise technical events.
+<p>
+  <picture>
+    <source media="(max-width: 700px)" srcset="./assets/club-experience-mobile.svg">
+    <img src="./assets/club-experience.svg" width="100%" alt="I joined the competitive programming team at Microsoft Innovations Club, VIT Chennai in August 2025. I mentor students in data structures and algorithms and help organise technical events.">
+  </picture>
+</p>
 
 <p>
   <picture>

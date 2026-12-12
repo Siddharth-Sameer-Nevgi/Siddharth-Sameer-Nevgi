@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 350" width="620" height="350">
+  <title>Competitive programming at Microsoft Innovations Club, VIT Chennai</title>
+  <defs>
+    <linearGradient id="panel" x2="1" y2=".4">
+      <stop stop-color="#102a48"/>
+      <stop offset=".7" stop-color="#0c1526"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="618" height="348" rx="22" fill="url(#panel)" stroke="#24334b" stroke-width="1.6"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="32" y="55" fill="#75bbff" font-size="20" font-weight="700" letter-spacing="1.5">CLUB EXPERIENCE</text>
+    <rect x="342" y="24" width="246" height="45" rx="22" fill="#103032"/>
+    <circle cx="367" cy="46" r="6" fill="#60f3dc"/>
+    <text x="384" y="54" font-size="22" fill="#8ef2dd">Aug 2025 – Present</text>
+    <text x="31" y="123" font-size="33" font-weight="700" letter-spacing="-.6" fill="#f4f8ff">Competitive Programming Member</text>
+    <text x="32" y="166" font-size="26" font-weight="700" fill="#a6cfff">Microsoft Innovations Club, VIT Chennai</text>
+    <path d="M32 195H588" stroke="#29405e" stroke-width="2"/>
+    <text x="32" y="241" font-size="26" fill="#c5d2e7">I mentor students in data structures</text>
+    <text x="32" y="277" font-size="26" fill="#c5d2e7">and algorithms and help organise</text>
+    <text x="32" y="313" font-size="26" fill="#c5d2e7">technical events.</text>
+  </g>
+</svg>
