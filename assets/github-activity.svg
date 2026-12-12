@@ -402,13 +402,13 @@
 </g>
 <text x="34" y="382" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0">Repos by primary language</text>
 <circle cx="351" cy="376" r="6" fill="#439cff" stroke="none" stroke-width="1"/>
-<text x="368" y="382" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Python  6</text>
+<text x="368" y="382" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Python</text>
 <circle cx="533" cy="376" r="6" fill="#eecc73" stroke="none" stroke-width="1"/>
-<text x="550" y="382" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">JavaScript  6</text>
+<text x="550" y="382" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">JavaScript</text>
 <circle cx="746" cy="376" r="6" fill="#a28cff" stroke="none" stroke-width="1"/>
-<text x="763" y="382" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">HTML  2</text>
+<text x="763" y="382" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">HTML</text>
 <circle cx="905" cy="376" r="6" fill="#64809c" stroke="none" stroke-width="1"/>
-<text x="922" y="382" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Other / none  7</text>
+<text x="922" y="382" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Other / none</text>
 </g>
 <rect x="0.8" y="0.8" width="1118.4" height="404.4" rx="21" fill="none" stroke="#24334b" stroke-width="1.6"/>
 </svg>

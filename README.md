@@ -82,8 +82,8 @@ I joined the competitive programming team at **Microsoft Innovations Club, VIT C
 
 <p>
   <a href="https://github.com/Siddharth-Sameer-Nevgi?tab=overview"><picture>
-    <source media="(max-width: 700px)" srcset="./assets/activity-mobile.svg">
-    <img src="./assets/activity.svg" width="100%" alt="GitHub activity as of 12 Dec 2026. Contributions: 144, Active days: 30, Longest streak: 3 days, Best day: 53, Public repos: 21">
+    <source media="(max-width: 700px)" srcset="./assets/github-activity-mobile.svg">
+    <img src="./assets/github-activity.svg" width="100%" alt="GitHub activity as of 12 Dec 2026. Contributions: 144, Active days: 30, Longest streak: 3 days, Best day: 53, Public repos: 21">
   </picture></a>
 </p>
 

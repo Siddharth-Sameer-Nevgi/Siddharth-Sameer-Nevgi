@@ -403,16 +403,16 @@
 <text x="32" y="466" fill="#75bbff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" letter-spacing="1.5">REPOS BY PRIMARY LANGUAGE</text>
 <rect x="32" y="491" width="169.6" height="13" rx="4" fill="#439cff" stroke="none" stroke-width="1"/>
 <circle cx="39" cy="551" r="6" fill="#439cff" stroke="none" stroke-width="1"/>
-<text x="57" y="558" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Python   6</text>
+<text x="57" y="558" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Python</text>
 <rect x="204.6" y="491" width="169.6" height="13" rx="4" fill="#eecc73" stroke="none" stroke-width="1"/>
 <circle cx="349" cy="551" r="6" fill="#eecc73" stroke="none" stroke-width="1"/>
-<text x="367" y="558" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">JavaScript   6</text>
+<text x="367" y="558" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">JavaScript</text>
 <rect x="377.2" y="491" width="54.5" height="13" rx="4" fill="#a28cff" stroke="none" stroke-width="1"/>
 <circle cx="39" cy="593" r="6" fill="#a28cff" stroke="none" stroke-width="1"/>
-<text x="57" y="600" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">HTML   2</text>
+<text x="57" y="600" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">HTML</text>
 <rect x="434.7" y="491" width="198.3" height="13" rx="4" fill="#64809c" stroke="none" stroke-width="1"/>
 <circle cx="349" cy="593" r="6" fill="#64809c" stroke="none" stroke-width="1"/>
-<text x="367" y="600" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Other / none   7</text>
+<text x="367" y="600" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Other / none</text>
 </g>
 <rect x="0.8" y="0.8" width="668.4" height="643.4" rx="21" fill="none" stroke="#24334b" stroke-width="1.6"/>
 </svg>
