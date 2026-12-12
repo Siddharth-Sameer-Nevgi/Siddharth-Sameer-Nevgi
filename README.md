@@ -24,13 +24,8 @@
 <p>
   <picture>
     <source media="(max-width: 700px)" srcset="./assets/intro-mobile.svg">
-    <img width="100%" src="./assets/intro.svg" alt="I’m Siddharth, a B.Tech computer science student at VIT Chennai, class of 2028. I build real-time apps, compete on CodeChef and LeetCode, and mentor students. My interests include concurrency, algorithms and information retrieval.">
+    <img width="100%" src="./assets/intro.svg" alt="Hi, I’m Siddharth. I like figuring out how things work. My favourite way to learn is to try a small idea, see where it breaks, and compare notes with other developers.">
   </picture>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Siddharth-Sameer-Nevgi/mediflow#concurrency"><picture><source media="(max-width: 700px)" srcset="./assets/booking-mobile.svg"><img width="49%" src="./assets/booking.svg" alt="MediFlow — How do you assign queue numbers when ten patients book at once?"></picture></a>
-  <a href="https://github.com/Siddharth-Sameer-Nevgi/CAES-RAG/blob/main/docs/DECISIONS.md"><picture><source media="(max-width: 700px)" srcset="./assets/retrieval-mobile.svg"><img width="49%" src="./assets/retrieval.svg" alt="CAES-RAG — When should a search system stop looking for more evidence?"></picture></a>
 </p>
 
 ## Projects
@@ -68,7 +63,7 @@
 <p>
   <picture>
     <source media="(max-width: 700px)" srcset="./assets/stack-mobile.svg">
-    <img src="./assets/stack.svg" width="100%" alt="Languages: C++, Python, TypeScript, JavaScript, C · Frontend: React, Next.js, Tailwind, HTML, CSS · Backend: Node.js, Express, Socket.IO, PostgreSQL, MongoDB · Tools: Git, Docker, Linux, Postman, Vercel">
+    <img src="./assets/stack.svg" width="100%" alt="Languages: C++, C#, Python, TypeScript, JavaScript, C · Frontend: React, Next.js, Tailwind, HTML, CSS · Backend: Node.js, Express, Socket.IO, .NET, PostgreSQL, MongoDB · Tools: Git, Docker, Linux, Postman, Vercel">
   </picture>
 </p>
 
