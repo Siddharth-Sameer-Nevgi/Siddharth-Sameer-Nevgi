@@ -3,19 +3,19 @@
 <defs><clipPath id="bounds"><rect width="670" height="645" rx="22"/></clipPath></defs><g clip-path="url(#bounds)">
 <rect x="0" y="0" width="670" height="645" rx="0" fill="#0c1526" stroke="none" stroke-width="1"/>
 <text x="32" y="48" fill="#75bbff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" letter-spacing="1.5">PAST YEAR</text>
-<text x="638" y="48" fill="#a0b4cf" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="end" letter-spacing="0">As of 12 Dec 2026</text>
-<text x="33" y="106" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" text-anchor="start" letter-spacing="-1">144</text>
+<text x="638" y="48" fill="#a0b4cf" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="end" letter-spacing="0" id="as-of">As of 12 Dec 2026</text>
+<text x="33" y="106" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" text-anchor="start" letter-spacing="-1" id="contributions">144</text>
 <text x="33" y="137" fill="#a0b4cf" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Contributions</text>
-<text x="245" y="106" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" text-anchor="start" letter-spacing="-1">30</text>
+<text x="245" y="106" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" text-anchor="start" letter-spacing="-1" id="active-days">30</text>
 <text x="245" y="137" fill="#a0b4cf" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Active days</text>
-<text x="457" y="106" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" text-anchor="start" letter-spacing="-1">3 days</text>
+<text x="457" y="106" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" text-anchor="start" letter-spacing="-1" id="streak">3 days</text>
 <text x="457" y="137" fill="#a0b4cf" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Longest streak</text>
-<text x="33" y="205" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" text-anchor="start" letter-spacing="-1">53</text>
+<text x="33" y="205" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" text-anchor="start" letter-spacing="-1" id="best-day">53</text>
 <text x="33" y="236" fill="#a0b4cf" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Best day</text>
-<text x="246" y="205" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" text-anchor="start" letter-spacing="-1">21</text>
+<text x="246" y="205" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" text-anchor="start" letter-spacing="-1" id="repos">21</text>
 <text x="246" y="236" fill="#a0b4cf" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Public repos</text>
 <path d="M32 276H638" fill="none" stroke="#24334b" stroke-width="1.6" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
-<g transform="translate(32 327)">
+<g id="calendar" transform="translate(32 327)">
 <rect x="0.0" y="0.0" width="9.4" height="9.4" rx="2" fill="#1e2d47" stroke="none" stroke-width="1"/>
 <rect x="0.0" y="11.4" width="9.4" height="9.4" rx="2" fill="#1e2d47" stroke="none" stroke-width="1"/>
 <rect x="0.0" y="22.9" width="9.4" height="9.4" rx="2" fill="#1e2d47" stroke="none" stroke-width="1"/>
@@ -401,16 +401,16 @@
 <rect x="595.4" y="68.7" width="9.4" height="9.4" rx="2" fill="#a1deff" stroke="none" stroke-width="1"/>
 </g>
 <text x="32" y="466" fill="#75bbff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" letter-spacing="1.5">REPOS BY PRIMARY LANGUAGE</text>
-<rect x="32" y="491" width="169.6" height="13" rx="4" fill="#439cff" stroke="none" stroke-width="1"/>
+<rect x="32" y="491" width="169.6" height="13" rx="4" fill="#439cff" id="bar-python" stroke="none" stroke-width="1"/>
 <circle cx="39" cy="551" r="6" fill="#439cff" stroke="none" stroke-width="1"/>
 <text x="57" y="558" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Python</text>
-<rect x="204.6" y="491" width="169.6" height="13" rx="4" fill="#eecc73" stroke="none" stroke-width="1"/>
+<rect x="204.6" y="491" width="169.6" height="13" rx="4" fill="#eecc73" id="bar-javascript" stroke="none" stroke-width="1"/>
 <circle cx="349" cy="551" r="6" fill="#eecc73" stroke="none" stroke-width="1"/>
 <text x="367" y="558" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">JavaScript</text>
-<rect x="377.2" y="491" width="54.5" height="13" rx="4" fill="#a28cff" stroke="none" stroke-width="1"/>
+<rect x="377.2" y="491" width="54.5" height="13" rx="4" fill="#a28cff" id="bar-html" stroke="none" stroke-width="1"/>
 <circle cx="39" cy="593" r="6" fill="#a28cff" stroke="none" stroke-width="1"/>
 <text x="57" y="600" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">HTML</text>
-<rect x="434.7" y="491" width="198.3" height="13" rx="4" fill="#64809c" stroke="none" stroke-width="1"/>
+<rect x="434.7" y="491" width="198.3" height="13" rx="4" fill="#64809c" id="bar-other" stroke="none" stroke-width="1"/>
 <circle cx="349" cy="593" r="6" fill="#64809c" stroke="none" stroke-width="1"/>
 <text x="367" y="600" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Other / none</text>
 </g>
