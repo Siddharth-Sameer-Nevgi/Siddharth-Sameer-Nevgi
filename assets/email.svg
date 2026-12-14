@@ -1,13 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 332 79" width="332" height="79">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 76" width="440" height="76">
 <title>Email</title>
-<defs><clipPath id="bounds"><rect width="332" height="79" rx="22"/></clipPath></defs><g clip-path="url(#bounds)">
-<rect x="0" y="0" width="332" height="79" rx="0" fill="#101e34" stroke="none" stroke-width="1"/>
-<g transform="translate(33 23)">
+<defs><clipPath id="bounds"><rect width="440" height="76" rx="18"/></clipPath></defs><g clip-path="url(#bounds)">
+<rect x="0" y="0" width="440" height="76" rx="0" fill="#101e34" stroke="none" stroke-width="1"/>
+<style>@media(max-width:190px){.arrow{display:none}.label{font-size:48px;transform:translateY(6px)}}</style>
+<g transform="translate(38 22)">
 <rect x="0" y="3" width="34" height="25" rx="5" fill="none" stroke="#75bbff" stroke-width="2.5"/>
 <path d="M2 6l15 11 15 -11" fill="none" stroke="#75bbff" stroke-width="2.5" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
-<text x="84" y="50" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" text-anchor="start" letter-spacing="0">Email</text>
-<path d="M280 48l17 -17m-16 0h16v16" fill="none" stroke="#75bbff" stroke-width="2.5" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text class="label" x="92" y="49" fill="#f4f8ff" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" text-anchor="start" letter-spacing="0">Email</text>
+<path class="arrow" d="M383 47l17 -17m-16 0h16v16" fill="none" stroke="#75bbff" stroke-width="2.5" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
-<rect x="0.8" y="0.8" width="330.4" height="77.4" rx="21" fill="none" stroke="#24334b" stroke-width="1.6"/>
+<rect x="0.8" y="0.8" width="438.4" height="74.4" rx="17" fill="none" stroke="#24334b" stroke-width="1.6"/>
 </svg>

@@ -12,10 +12,10 @@
 </p>
 
 <p align="center">
-  <a href="#projects"><img width="24%" src="./assets/nav-projects.svg" alt="Projects"></a>
-  <a href="#stack"><img width="24%" src="./assets/nav-stack.svg" alt="Stack"></a>
-  <a href="#log"><img width="24%" src="./assets/nav-log.svg" alt="Log"></a>
-  <a href="#stats"><img width="24%" src="./assets/nav-stats.svg" alt="Stats"></a>
+  <a href="#projects"><img width="23.5%" src="./assets/nav-projects.svg" alt="Projects"></a>
+  <a href="#stack"><img width="23.5%" src="./assets/nav-stack.svg" alt="Stack"></a>
+  <a href="#log"><img width="23.5%" src="./assets/nav-log.svg" alt="Log"></a>
+  <a href="#stats"><img width="23.5%" src="./assets/nav-stats.svg" alt="Stats"></a>
 </p>
 
 ## Projects

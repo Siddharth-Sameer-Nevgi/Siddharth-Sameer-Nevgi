@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 62" width="210" height="62">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 60" width="288" height="60">
 <title>Log</title>
-<defs><clipPath id="bounds"><rect width="210" height="62" rx="22"/></clipPath></defs><g clip-path="url(#bounds)">
-<rect x="0" y="0" width="210" height="62" rx="0" fill="#0c1526" stroke="none" stroke-width="1"/>
-<style>.small{display:none}@media(max-width:114px){.full{display:none}.small{display:inline}}</style><g class="full">
+<defs><clipPath id="bounds"><rect width="288" height="60" rx="16"/></clipPath></defs><g clip-path="url(#bounds)">
+<rect x="0" y="0" width="288" height="60" rx="0" fill="#0c1526" stroke="none" stroke-width="1"/>
+<style>.small{display:none}@media(max-width:140px){.full{display:none}.small{display:inline}}</style><g class="full" transform="translate(39 -1)">
 <g transform="translate(64 31)">
 <path d="M-7 -12H7V-3a7 7 0 0 1 -14 0ZM-7 -9H-14Q-14 1 -6 1M7 -9H14Q14 1 6 1M0 4v8M-6 12H6" fill="none" stroke="#ffb782" stroke-width="2.4" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
 <text x="90" y="39" fill="#c5d2e7" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0">Log</text>
 </g>
 <g class="small">
-<text x="105" y="42" fill="#ffb782" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="0">Log</text>
+<text x="144" y="44" fill="#ffb782" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" text-anchor="middle" letter-spacing="0">Log</text>
 </g>
 </g>
-<rect x="0.8" y="0.8" width="208.4" height="60.4" rx="21" fill="none" stroke="#24334b" stroke-width="1.6"/>
+<rect x="0.8" y="0.8" width="286.4" height="58.4" rx="15" fill="none" stroke="#24334b" stroke-width="1.6"/>
 </svg>
