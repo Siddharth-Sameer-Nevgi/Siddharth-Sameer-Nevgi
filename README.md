@@ -12,20 +12,10 @@
 </p>
 
 <p align="center">
-  <a href="#about"><img width="19%" src="./assets/nav-about.svg" alt="About"></a>
-  <a href="#projects"><img width="19%" src="./assets/nav-projects.svg" alt="Projects"></a>
-  <a href="#stack"><img width="19%" src="./assets/nav-stack.svg" alt="Stack"></a>
-  <a href="#log"><img width="19%" src="./assets/nav-log.svg" alt="Log"></a>
-  <a href="#stats"><img width="19%" src="./assets/nav-stats.svg" alt="Stats"></a>
-</p>
-
-## About
-
-<p>
-  <picture>
-    <source media="(max-width: 700px)" srcset="./assets/about-me-mobile.svg">
-    <img width="100%" src="./assets/about-me.svg" alt="Hi, I’m Siddharth. I like figuring out how things work. My favourite way to learn is to try a small idea, see where it breaks, and compare notes with other developers.">
-  </picture>
+  <a href="#projects"><img width="24%" src="./assets/nav-projects.svg" alt="Projects"></a>
+  <a href="#stack"><img width="24%" src="./assets/nav-stack.svg" alt="Stack"></a>
+  <a href="#log"><img width="24%" src="./assets/nav-log.svg" alt="Log"></a>
+  <a href="#stats"><img width="24%" src="./assets/nav-stats.svg" alt="Stats"></a>
 </p>
 
 ## Projects
