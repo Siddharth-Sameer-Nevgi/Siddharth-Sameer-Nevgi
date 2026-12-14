@@ -1,21 +1,21 @@
 <p>
   <picture>
-    <source media="(max-width: 700px)" srcset="./assets/banner-mobile.svg">
-    <img src="./assets/banner.svg" width="100%" alt="Siddharth Sameer Nevgi · Software Developer · Chennai, India">
+    <source media="(max-width: 700px)" srcset="./assets/header/banner-mobile.svg">
+    <img src="./assets/header/banner.svg" width="100%" alt="Siddharth Sameer Nevgi · Software Developer · Chennai, India">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://siddharth-sameer-nevgi.github.io/Portfolio/"><img width="32%" src="./assets/portfolio.svg" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/siddharth-sameer-nevgi/"><img width="32%" src="./assets/linkedin.svg" alt="LinkedIn"></a>
-  <a href="mailto:siddharthnevgi@gmail.com"><img width="32%" src="./assets/email.svg" alt="Email Siddharth"></a>
+  <a href="https://siddharth-sameer-nevgi.github.io/Portfolio/"><img width="32%" src="./assets/header/portfolio.svg" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/siddharth-sameer-nevgi/"><img width="32%" src="./assets/header/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:siddharthnevgi@gmail.com"><img width="32%" src="./assets/header/email.svg" alt="Email Siddharth"></a>
 </p>
 
 <p align="center">
-  <a href="#projects"><img width="23.5%" src="./assets/nav-projects.svg" alt="Projects"></a>
-  <a href="#stack"><img width="23.5%" src="./assets/nav-stack.svg" alt="Stack"></a>
-  <a href="#log"><img width="23.5%" src="./assets/nav-log.svg" alt="Log"></a>
-  <a href="#stats"><img width="23.5%" src="./assets/nav-stats.svg" alt="Stats"></a>
+  <a href="#projects"><img width="23.5%" src="./assets/header/nav-projects.svg" alt="Projects"></a>
+  <a href="#stack"><img width="23.5%" src="./assets/header/nav-stack.svg" alt="Stack"></a>
+  <a href="#log"><img width="23.5%" src="./assets/header/nav-log.svg" alt="Log"></a>
+  <a href="#stats"><img width="23.5%" src="./assets/header/nav-stats.svg" alt="Stats"></a>
 </p>
 
 ## Projects
