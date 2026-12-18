@@ -78,7 +78,7 @@
 <p>
   <a href="https://github.com/Siddharth-Sameer-Nevgi?tab=overview"><picture>
     <source media="(max-width: 700px)" srcset="./assets/github-activity-mobile.svg">
-    <img src="./assets/github-activity.svg" width="100%" alt="GitHub activity as of 18 Dec 2026. Contributions: 177, Active days: 34, Longest streak: 4 days, Best day: 53, Public repos: 21">
+    <img src="./assets/github-activity.svg" width="100%" alt="GitHub activity as of 18 Dec 2026. Contributions: 222, Active days: 35, Longest streak: 6 days, Best day: 53, Public repos: 21">
   </picture></a>
 </p>
 
